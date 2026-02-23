@@ -20,6 +20,12 @@ venv/
 *.swp
 *.tmp
 
+# Node.js / Frontend
+node_modules/
+.next/
+frontend/.next/
+frontend/node_modules/
+
 # OS
 .DS_Store
 Thumbs.db

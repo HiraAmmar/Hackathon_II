@@ -212,6 +212,8 @@ See `.specify/memory/constitution.md` for code quality, testing, performance, se
 ## Active Technologies
 - Python 3.13+ + None (standard library only for production code) (001-console-todo-app)
 - In-memory Python list (no persistence) (001-console-todo-app)
+- Python 3.13+ (backend), TypeScript/JavaScript (frontend via Next.js) + FastAPI (web framework), SQLModel (ORM combining SQLAlchemy + Pydantic), uvicorn (ASGI server), psycopg2-binary (PostgreSQL driver), Next.js 14+ (React framework), Tailwind CSS (styling) (002-fullstack-web-app)
+- Neon Serverless PostgreSQL (free tier, connection string via .env) (002-fullstack-web-app)
 
 ## Recent Changes
 - 001-console-todo-app: Added Python 3.13+ + None (standard library only for production code)
